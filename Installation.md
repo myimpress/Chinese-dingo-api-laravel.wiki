@@ -1,7 +1,7 @@
 To install this package you will need:
 
 <li>Laravel 5.1+ or Lumen 5.1+</li>
-PHP 5.5.9+
+<li>PHP 5.5.9+</li>
 You must then modify your composer.json file and run composer update to include the latest version of the package in your project.
 
 "require": {
