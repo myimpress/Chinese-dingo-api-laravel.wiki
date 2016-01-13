@@ -1,16 +1,19 @@
-To install this package you will need:
+安装这个包之前,你需要:
 
 <li>Laravel 5.1+ or Lumen 5.1+</li>
 <li>PHP 5.5.9+</li>
-You must then modify your composer.json file and run composer update to include the latest version of the package in your project.
 
+You must then modify your composer.json file and run composer update to include the latest version of the package in your project.
+然后，您必须按以下修改composer.json文件并运行 composer update 更新你的项目。
 "require": {
     "dingo/api": "1.0.*@dev"
 }
-Or you can run the composer require command from your terminal.
 
+或者，您可以在终端运行 composer 命令。
 composer require dingo/api:1.0.x@dev
+
 At this time the package is still in a developmental stage and as such does not have a stable release. You may need to set your minimum-stability to dev.
+
 Once the package is installed the next step is dependant on which framework you're using.
 
 Laravel
