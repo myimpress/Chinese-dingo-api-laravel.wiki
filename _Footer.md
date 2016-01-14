@@ -1,1 +1,0 @@
-<a href="https://github.com/myimpress/Chinese-dingo-api-laravel/wiki/Installation">配置</a>
