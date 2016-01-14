@@ -1,44 +1,52 @@
 安装这个包之前,你需要:
 
-<li>Laravel 5.1+ or Lumen 5.1+</li>
-<li>PHP 5.5.9+</li>
+*  Laravel 5.1+ or Lumen 5.1
+*  PHP 5.5.9+
 
-You must then modify your composer.json file and run composer update to include the latest version of the package in your project.
-然后，您必须按以下修改composer.json文件并运行 composer update 更新你的项目。
+
+然后，您必须按以下修改 `composer.json`  文件并运行 `composer update` 更新你的项目。
 "require": {
     "dingo/api": "1.0.*@dev"
 }
 
-或者，您可以在终端运行 composer 命令。
-composer require dingo/api:1.0.x@dev
+或者，您可以在终端运行 `composer require` 命令。
+`composer require dingo/api:1.0.x@dev`
 
-At this time the package is still in a developmental stage and as such does not have a stable release. You may need to set your minimum-stability to dev.
 
-Once the package is installed the next step is dependant on which framework you're using.
+>此时的包仍处于发展阶段，因此没有一个稳定的版本。您可能需要设置minimum-stability开发。
 
-Laravel
+### Laravel
 
-Open config/app.php and register the required service provider above your application providers.
 
-'providers' => [
+打开config/ app.php和注册所需的服务提供者上面的应用软件供应商。
+
+
+`` 'providers' => [
     Dingo\Api\Provider\LaravelServiceProvider::class
-]
-If you'd like to make configuration changes in the configuration file you can pubish it with the following Aritsan command:
+] ``
 
-php artisan vendor:publish --provider="Dingo\Api\Provider\LaravelServiceProvider"
-Lumen
 
-Open bootstrap/app.php and register the required service provider.
+如果您想使配置文件中的配置更改，您可以用下面的命令Aritsan pubish
 
-$app->register(Dingo\Api\Provider\LumenServiceProvider::class);
-Facades
+``php artisan vendor:publish --provider="Dingo\Api\Provider\LaravelServiceProvider"``
 
-There are two facades shipped with the package. You can add either of them should you wish.
+### Lumen
 
-Dingo\Api\Facade\API
+打开 bootstrap/app.php 注册所需要的服务提供商
 
-This is a facade for the dispatcher, however, it also provides helper methods for other methods throughout the package.
+``$app->register(Dingo\Api\Provider\LumenServiceProvider::class);``
 
-Dingo\Api\Facade\Route
+### Facades
 
-This is a facade for the API router and can be used to fetch the current route, request, check the current route name, etc.
+有两个门面附带的包。你可以添加他们中的任何一个。
+
+
+### `Dingo\Api\Facade\API`
+
+
+然而,这是一个门面的调度员,它还提供了其他方法的辅助方法。
+
+
+#### `Dingo\Api\Facade\Route`
+
+他是一个门面的API路由器,可以用来获取当前路线,请求,检查当前路线名称等
