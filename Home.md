@@ -5,7 +5,7 @@
 
 1 . <a href="https://github.com/myimpress/Chinese-dingo-api-laravel/wiki/Installation">安装</a>
 
-1 . <a href="https://github.com/myimpress/Chinese-dingo-api-laravel/wiki/Installation">安装</a>
+1 . <a href="https://github.com/myimpress/Chinese-dingo-api-laravel/wiki/%E9%85%8D%E7%BD%AE/_edit">配置</a>
 
 1 . <a href="https://github.com/myimpress/Chinese-dingo-api-laravel/wiki/Installation">安装</a>
 
