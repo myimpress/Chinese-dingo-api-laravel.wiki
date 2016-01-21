@@ -80,9 +80,11 @@
 
 对于更复杂的配置，您将需要一个服务供应商或引导文件。
 
-`$app['Dingo\Api\Auth\Auth']->extend('oauth', function ($app) {
+```
+$app['Dingo\Api\Auth\Auth']->extend('oauth', function ($app) {
    return new Dingo\Api\Auth\Provider\JWT($app['Tymon\JWTAuth\JWTAuth']);
-});`
+});
+```
 
 ###节流/速率限制(本人:没弄懂)
 
@@ -91,9 +93,11 @@
 
 对于更复杂的配置，您将需要一个服务供应商或引导文件。
 
-`$app['Dingo\Api\Http\RateLimit\Handler']->extend(function ($app) {
+```
+$app['Dingo\Api\Http\RateLimit\Handler']->extend(function ($app) {
     return new Dingo\Api\Http\RateLimit\Throttle\Authenticated;
-});`
+});
+```
 
 ###响应变压器
 
@@ -101,13 +105,15 @@
 
 您可以在配置此`.env`。文件，但是，对于更复杂的配置，您将需要一个服务供应商或引导文件。
 
-`$app['Dingo\Api\Transformer\Factory']->setAdapter(function ($app) {
+```
+$app['Dingo\Api\Transformer\Factory']->setAdapter(function ($app) {
     $fractal = new League\Fractal\Manager;
 
     $fractal->setSerializer(new League\Fractal\Serializer\JsonApiSerializer);
 
     return new Dingo\Api\Transformer\Adapter\Fractal($fractal);
-});`
+});
+```
 
 ###响应格式
 
@@ -123,15 +129,17 @@
 
 您必须在已发布的配置文件或引导文件进行配置。
 
-`$app [ ' Dingo\Api\Exception\Handler ' ] -> setErrorFormat([ 
-    ' error '  => [ 
-        ' message '  =>  ' :message ' , 
-        ' errors '  =>  ' :errors ' , 
-        ' code '  =>  ' :code ' , 
-        ' status_code '  =>  ' :status_code ' , 
-        ' debug '  =>  ' :debug '
-     ] 
-]);`
+```
+$app['Dingo\Api\Exception\Handler']->setErrorFormat([
+    'error' => [
+        'message' => ':message',
+        'errors' => ':errors',
+        'code' => ':code',
+        'status_code' => ':status_code',
+        'debug' => ':debug'
+    ]
+]);
+```
 
 ###调试模式
 
